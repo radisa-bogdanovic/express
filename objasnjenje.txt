@@ -1,0 +1,7 @@
+
+//  Taksovi
+
+C - Create -- Napravi task 
+R - Read -- Procitaj/prikazi task/taskove
+U - Update -- Azuiriraj neki task 
+D - Delete -- Obrisi neki task  
